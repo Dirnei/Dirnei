@@ -6,6 +6,8 @@
 - 🏠 Smart home tinkerer — from firmware to cloud
 - 🔧 Pragmatic problem solver. Programmer 4 life.
 - 🌐 [dirnhofer.net](http://www.dirnhofer.net)
+- 🏢 Member of [@Leberkas-org](https://github.com/Leberkas-org) & [@binKraken](https://github.com/binkraken)
+
 
 ---
 
