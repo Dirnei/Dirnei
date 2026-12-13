@@ -1,0 +1,28 @@
+{
+  "github": "Dirnei",
+  "name": "Dirnei",
+  "role": "Software architect",
+  "core": {
+    "title": "Platforms and distributed systems",
+    "sub": ".NET, Akka.NET, Kubernetes, gRPC"
+  },
+  "areas": [
+    { "key": "home", "title": "Home automation", "sub": "Zigbee, Node-RED, ESP32", "proto": "MQTT" },
+    { "key": "devops", "title": "DevOps", "sub": "Pipelines, containers, CI", "proto": "CI/CD" },
+    { "key": "games", "title": "Games", "sub": "Mods, servers, experiments", "proto": "for fun" },
+    { "key": "homelab", "title": "Homelab", "sub": "Servers nobody asked for", "proto": "SSH" },
+    { "key": "networking", "title": "Networking", "sub": "VLANs, routing, firewalls", "proto": "TCP/IP" }
+  ],
+  "automation": {
+    "title": "Automation",
+    "sub": "Solar, PLCs, anything with a port",
+    "subPhone": "Solar, PLCs, open ports",
+    "proto": "OPC UA"
+  },
+  "stack": [
+    "C#", ".NET", "ASP.NET Core", "Akka.NET", "Akka.Streams", "Event sourcing", "CQRS", "MongoDB", "PostgreSQL",
+    "SQL Server", "Kubernetes", "Docker", "GitHub Actions", "Azure DevOps", "Azure", "AWS", "Linux", "PowerShell",
+    "Go", "TypeScript", "Python", "C++", "MQTT", "HTTP", "SSE", "gRPC", "Node-RED", "Zigbee2MQTT", "ESP32",
+    "PlatformIO", "Zephyr RTOS", "Modbus", "OPC UA"
+  ]
+}
