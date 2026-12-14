@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13",
+    "repo": "Dirnei",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
     "date": "2026-12-12",
     "repo": "map2plotter",
     "kind": "push",
@@ -23,13 +30,6 @@
   {
     "date": "2026-11-25",
     "repo": "map2plotter",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
-  },
-  {
-    "date": "2026-11-20",
-    "repo": "minecraft-ftb-docker",
     "kind": "push",
     "count": 1,
     "what": "pushed commits"
