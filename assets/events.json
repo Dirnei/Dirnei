@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-16",
+    "repo": "Patchbay",
+    "kind": "push",
+    "count": 4,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-16",
+    "repo": "brim",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-16",
     "repo": "servus.akka",
     "kind": "pr",
     "count": 1,
@@ -9,29 +23,15 @@
   {
     "date": "2026-12-16",
     "repo": "servus.akka",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-16",
+    "repo": "servus.akka",
     "kind": "pr",
     "count": 1,
     "what": "opened a pull request"
-  },
-  {
-    "date": "2026-12-15",
-    "repo": "Patchbay.EISCP",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
-  },
-  {
-    "date": "2026-12-15",
-    "repo": "Patchbay.EISCP",
-    "kind": "review",
-    "count": 1,
-    "what": "reviewed a pull request"
-  },
-  {
-    "date": "2026-12-13",
-    "repo": "Dirnei",
-    "kind": "push",
-    "count": 2,
-    "what": "pushed commits"
   }
 ]
