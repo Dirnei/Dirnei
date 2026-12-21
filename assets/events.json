@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20",
+    "repo": "Patchbay",
+    "kind": "pr",
+    "count": 1,
+    "what": "finished a pull request"
+  },
+  {
     "date": "2026-12-17",
     "repo": "Patchbay",
     "kind": "push",
@@ -26,12 +33,5 @@
     "kind": "pr",
     "count": 1,
     "what": "finished a pull request"
-  },
-  {
-    "date": "2026-12-16",
-    "repo": "servus.akka",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
   }
 ]
