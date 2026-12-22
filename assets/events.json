@@ -7,6 +7,20 @@
     "what": "finished a pull request"
   },
   {
+    "date": "2026-12-20",
+    "repo": "Patchbay",
+    "kind": "push",
+    "count": 2,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-20",
+    "repo": "brim",
+    "kind": "push",
+    "count": 2,
+    "what": "pushed commits"
+  },
+  {
     "date": "2026-12-17",
     "repo": "Patchbay",
     "kind": "push",
@@ -19,19 +33,5 @@
     "kind": "push",
     "count": 6,
     "what": "pushed commits"
-  },
-  {
-    "date": "2026-12-16",
-    "repo": "brim",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
-  },
-  {
-    "date": "2026-12-16",
-    "repo": "servus.akka",
-    "kind": "pr",
-    "count": 1,
-    "what": "finished a pull request"
   }
 ]
