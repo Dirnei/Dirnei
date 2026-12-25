@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25",
+    "repo": "blimko",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
     "date": "2026-12-23",
     "repo": "kptncook",
     "kind": "pr",
@@ -8,9 +15,16 @@
   },
   {
     "date": "2026-12-23",
+    "repo": "smutje",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-23",
     "repo": "kptncook",
     "kind": "push",
-    "count": 2,
+    "count": 3,
     "what": "pushed commits"
   },
   {
@@ -19,19 +33,5 @@
     "kind": "pr",
     "count": 1,
     "what": "opened a pull request"
-  },
-  {
-    "date": "2026-12-22",
-    "repo": "kptncook",
-    "kind": "pr",
-    "count": 1,
-    "what": "opened a pull request"
-  },
-  {
-    "date": "2026-12-22",
-    "repo": "kptncook",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
   }
 ]
