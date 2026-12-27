@@ -1,9 +1,16 @@
 [
   {
+    "date": "2026-12-26",
+    "repo": "blimko",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
     "date": "2026-12-25",
     "repo": "blimko",
     "kind": "push",
-    "count": 11,
+    "count": 13,
     "what": "pushed commits"
   },
   {
@@ -26,12 +33,5 @@
     "kind": "push",
     "count": 3,
     "what": "pushed commits"
-  },
-  {
-    "date": "2026-12-23",
-    "repo": "kptncook",
-    "kind": "pr",
-    "count": 1,
-    "what": "opened a pull request"
   }
 ]
