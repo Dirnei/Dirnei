@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "repo": "fex",
+    "kind": "push",
+    "count": 1,
+    "what": "pushed commits"
+  },
+  {
+    "date": "2026-12-30",
+    "repo": "fex",
+    "kind": "push",
+    "count": 2,
+    "what": "pushed commits"
+  },
+  {
     "date": "2026-12-30",
     "repo": "crewtorch",
     "kind": "push",
@@ -14,24 +28,10 @@
     "what": "pushed commits"
   },
   {
-    "date": "2026-12-30",
-    "repo": "fex",
-    "kind": "push",
-    "count": 1,
-    "what": "pushed commits"
-  },
-  {
     "date": "2026-12-28",
     "repo": "blimko",
     "kind": "push",
     "count": 1,
     "what": "pushed commits"
-  },
-  {
-    "date": "2026-12-28",
-    "repo": "hopp",
-    "kind": "pr",
-    "count": 1,
-    "what": "finished a pull request"
   }
 ]
